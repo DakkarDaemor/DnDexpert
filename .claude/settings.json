@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(Rename-Item -Path \"D:\\\\__APP__\\\\D&Dexpert\" -NewName \"DnDexpert\")",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(python -m uvicorn main:app --reload --port 8000)",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(npm run *)",
+      "Bash(echo \"Frontend PID: $!\")",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(npm install *)"
+    ]
+  }
+}

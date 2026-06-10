@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+.turbo/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Data (download separately)
+data/srd/*.json
+
+# Misc
+.DS_Store
+*.log
